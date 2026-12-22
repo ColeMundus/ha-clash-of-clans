@@ -49,7 +49,7 @@ def validate_member(name, data):
     if local.endswith(".json"):
         json.loads(data)
     if local == "brand/icon.png":
-        with Image.open(io.BytesIO(data)) as image:
+        with Image.open(io.BytesIO(data), formats=("PNG",)) as image:
             if image.format != "PNG" or image.size not in {(256, 256), (512, 512)}:
                 raise ValueError("Expected square 256px or 512px PNG brand icon")
             image.verify()
