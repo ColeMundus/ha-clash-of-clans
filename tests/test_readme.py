@@ -27,7 +27,7 @@ def test_readme_screenshots_resolve_without_embedded_metadata():
     screenshots = re.findall(r"!\[[^\]]+\]\((docs/images/[^)]+)\)", readme)
     assert screenshots == ["docs/images/setup.png"]
     for name in screenshots:
-        with Image.open(root / name) as image:
+        with Image.open(root / name, formats=("PNG",)) as image:
             assert image.format == "PNG"
             assert 256 <= image.width <= 1600
             assert 256 <= image.height <= 2000
