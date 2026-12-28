@@ -20,7 +20,7 @@ Requires **Home Assistant Core 2026.11.0 or newer**.
 
 Until catalog inclusion, add this repository as a custom integration in HACS/Marketplace.
 
-**Manual install:** Download the [release ZIP](https://github.com/ColeMundus/ha-clash-of-clans/releases/download/v0.1.0/clash_of_clans-0.1.0.zip), extract it into your Home Assistant configuration directory, and restart.
+**Manual install:** Use the versioned ZIP for manual installation. HACS uses a separate `hacs.zip` with a different directory layout. Download the [release ZIP](https://github.com/ColeMundus/ha-clash-of-clans/releases/download/v0.1.0/clash_of_clans-0.1.0.zip), extract it into your Home Assistant configuration directory, and restart.
 
 ## Create an API key
 

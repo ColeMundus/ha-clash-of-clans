@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 @pytest.mark.parametrize("filename", ["LICENSE", "NOTICE.md"])
 def test_source_download_includes_notices(filename):
-    """HACS downloads the component subtree, not repository-root notices."""
+    """Keep distribution notices in the component subtree for HACS."""
     assert (ROOT / PREFIX / filename).read_bytes() == (ROOT / filename).read_bytes()
 
 
